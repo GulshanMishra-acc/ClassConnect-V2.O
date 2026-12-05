@@ -1124,13 +1124,6 @@
    Add this code at the END of style.css
 ========================================= */
 
-/* Prevent horizontal scrolling */
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 html, body {
     max-width: 100%;
     overflow-x: hidden;
@@ -1434,3 +1427,19 @@ img {
     }
 }
 
+/* ---------- HERO HEIGHT FIX (desktop / tablet / desktop-site mode) ---------- */
+@media screen and (min-width: 768px) {
+    .mainPage_bg_img {
+        height: auto;
+        min-height: clamp(460px, 62vh, 600px);
+    }
+    .mainPage-content {
+        max-width: 1200px;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .mainPage_bg_img {
+        background-position: 75% center;
+    }
+}
