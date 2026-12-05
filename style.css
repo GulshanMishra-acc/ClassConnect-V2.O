@@ -1154,22 +1154,46 @@ img {
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
-
-    .mainPage-content {
-        padding: 30px;
-    }
-
     .semester-banner {
         padding: 25px;
     }
-
     .footer-container {
         flex-wrap: wrap;
         gap: 25px;
     }
-
     .chapter-list {
         width: 90%;
+    }
+    .mainPage-content{
+    padding: 50px 5%;
+    color: white;
+}
+.mainPage-content h2{
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+.mainPage-content h3{
+    font-size:22px;
+    margin-bottom: 10px;
+}
+.mainPage-content h4{
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+.mainPage-content p{
+    font-size: 14px;
+    margin: 15px 0;
+}
+.logo {
+        font-size: 40px;
+        padding: 10px;
+    }
+    .mainPage_bg_img {
+        min-height: 65vh;
+        height: auto;
+        /* padding: 50px 18px; */
+        background-position: center;
     }
 }
 
