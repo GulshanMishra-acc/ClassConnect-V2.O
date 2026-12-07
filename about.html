@@ -17,6 +17,17 @@
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/<unique-path>/script.js"></script>
+
+    <!-- For making website PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B2E63">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+  }
+</script>
+
 </head>
 
 <body>
