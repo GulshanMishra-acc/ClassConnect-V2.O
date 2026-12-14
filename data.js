@@ -195,7 +195,47 @@ const CLASSCONNECT_DATA = {
             {
               "title": "Experiment 5",
               "file": "assets/semester 1/C/Experiment No. 5 – Print Month Name Using Switch-Case.pdf"
-            }
+            },
+            {
+              "title": "Experiment 6",
+              "file": "assets/semester 1/C/Experiment 6.pdf"
+            },
+             {
+              "title": "Experiment 7",
+              "file": "assets/semester 1/C/Experiment 7.pdf"
+            },
+             {
+              "title": "Experiment 8",
+              "file": "assets/semester 1/C/Experiment 8.pdf"
+            },
+             {
+              "title": "Experiment 9",
+              "file": "assets/semester 1/C/Experiment 9.pdf"
+            },
+             {
+              "title": "Experiment 10",
+              "file": "assets/semester 1/C/Experiment 10.pdf"
+            },
+             {
+              "title": "Experiment 11",
+              "file": "assets/semester 1/C/Experiment 11.pdf"
+            },
+             {
+              "title": "Experiment 12",
+              "file": "assets/semester 1/C/Experiment 12.pdf"
+            },
+             {
+              "title": "Experiment 13",
+              "file": "assets/semester 1/C/Experiment 13.pdf"
+            },
+             {
+              "title": "Experiment 14",
+              "file": "assets/semester 1/C/Experiment 14.pdf"
+            },
+             {
+              "title": "Experiment 15",
+              "file": "assets/semester 1/C/Experiment 15.pdf"
+            },
           ],
           "books": [
             "1. The C programming by Kernighan Brain W. and Ritchie Dennis M., Pearson Education.",
@@ -242,7 +282,12 @@ const CLASSCONNECT_DATA = {
               "file": "assets/semester 1/BEE/Unit 4 Notes - Basic Electronics Engineering (ECE101).pdf"
             }
           ],
-          "assignments": [],
+          "assignments": [
+            {
+              "title": "Assignment 1",
+              "file": "assets/semester 1/BEE/ECE101 Assignment 1.pdf"
+            }
+          ],
           "practicals": [
             {
               "title": "Experiment 1",
